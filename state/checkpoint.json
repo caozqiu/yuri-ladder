@@ -14,15 +14,15 @@
       "rows": 4000
     },
     "games.ndjson": {
-      "sha256": "deee4ed8b7d0ed6c62bd32cbf295f66da46a7c3a5c7f4705efb7995ffaae3656",
-      "rows": 199159
+      "sha256": "38f9be0cdd2bb93851a1b92a334dc7ea447cf2a12e6fe1b2b74c7a7f1941dedb",
+      "rows": 201573
     },
     "pending.ndjson": {
-      "sha256": "7a6cde44a079429ab5f94e1e7292d80943dd54ade5ee26929b526e45f9d5bcd4",
-      "rows": 5700
+      "sha256": "9a6bc72da15e4f1af4f9775be1fb2bbaedca6063626e3ff0589280e9cb4ea489",
+      "rows": 2218
     },
     "sync_jobs.ndjson": {
-      "sha256": "9fbfaa8fd4a713fedb11cdff9aa2fbc0733078fe57f3a9bd5b4ad4e32485b577",
+      "sha256": "7f3f6b9740a89798a32eab25905c89365957ee399b14873064cface61b8059f2",
       "rows": 250
     },
     "site_config.ndjson": {
