@@ -18,11 +18,11 @@
       "rows": 156522
     },
     "pending.ndjson": {
-      "sha256": "523b6fe46a9b47cf5daab3a1b9239958fbbc3599c4e523ea9e1ef8b7732909d0",
-      "rows": 34614
+      "sha256": "abe95146f4e62cef23593a631e352bcdcce554ce8285446de22f96575b9e538f",
+      "rows": 54101
     },
     "sync_jobs.ndjson": {
-      "sha256": "2836e6f4c3ec37f9d7da099f7b678aeded1ec05e3fec754624b3b4064f928a5c",
+      "sha256": "a2431e78eefe42d5341387c4307ff18bd8d7a890c3d08127b4fb21bd940680fa",
       "rows": 251
     },
     "site_config.ndjson": {
