@@ -8,6 +8,66 @@
         "start": 1793325600,
         "end": 1798646400
       },
+      "snapshot": "07b9569d-5eee-448c-b47e-7ee418e59c68:32",
+      "cutoff": 1796498440,
+      "created": 1796498440,
+      "meta": {
+        "scanned": 500,
+        "players": 500,
+        "missing": 0,
+        "excluded": 184,
+        "unknown": 0,
+        "full": true,
+        "roster": "all",
+        "officialPlayers": 500
+      },
+      "file": "/data/snapshots/94dd14406d69fe574aca973f0472932f0298a2154d87ad4001cac2f0d3e6baf1.json",
+      "sha256": "94dd14406d69fe574aca973f0472932f0298a2154d87ad4001cac2f0d3e6baf1",
+      "history": {
+        "snapshot": "07b9569d-5eee-448c-b47e-7ee418e59c68:32",
+        "file": "/data/history/b4f78d231e7987a31f918a0dff850098c1ce51d8a863f1d5da2bbbdf41862415.json",
+        "sha256": "b4f78d231e7987a31f918a0dff850098c1ce51d8a863f1d5da2bbbdf41862415",
+        "observations": 114
+      }
+    },
+    {
+      "season": {
+        "id": 31,
+        "name": "2026-S5赛季",
+        "start": 1788224400,
+        "end": 1793203200
+      },
+      "snapshot": "07b9569d-5eee-448c-b47e-7ee418e59c68:31",
+      "cutoff": 1793203200,
+      "created": 1796498440,
+      "meta": {
+        "scanned": 500,
+        "players": 500,
+        "missing": 0,
+        "excluded": 184,
+        "unknown": 0,
+        "full": true,
+        "roster": "all",
+        "officialPlayers": 500
+      },
+      "file": "/data/snapshots/9a71d213a0ef89d42b762cdcc11ba1e458e404ba2649a49f49476f897eb8d384.json",
+      "sha256": "9a71d213a0ef89d42b762cdcc11ba1e458e404ba2649a49f49476f897eb8d384",
+      "history": {
+        "snapshot": "07b9569d-5eee-448c-b47e-7ee418e59c68:31",
+        "file": "/data/history/37a496c008b1ec00cb1dac1423b7e3946d7d9afbc5f34333e162f2cde5ca1845.json",
+        "sha256": "37a496c008b1ec00cb1dac1423b7e3946d7d9afbc5f34333e162f2cde5ca1845",
+        "observations": 238
+      }
+    }
+  ],
+  "previous": [
+    {
+      "season": {
+        "id": 32,
+        "name": "2026-S6赛季",
+        "start": 1793325600,
+        "end": 1798646400
+      },
       "snapshot": "34693765-5ef0-471b-89e5-48ef318134a9:32",
       "cutoff": 1795580432,
       "created": 1795580432,
@@ -58,9 +118,7 @@
         "sha256": "78dc4b6b8dd92acbbe8f75ca7aef684061eb2613996bb65ad82d3d6180f00dd0",
         "observations": 237
       }
-    }
-  ],
-  "previous": [
+    },
     {
       "season": {
         "id": 32,
@@ -118,69 +176,11 @@
         "sha256": "444fe44e5ddacdcc9daf18abbd881fb9e647718aa7a3a7c39c6e20ffbbd525e2",
         "observations": 236
       }
-    },
-    {
-      "season": {
-        "id": 32,
-        "name": "2026-S6赛季",
-        "start": 1793325600,
-        "end": 1798646400
-      },
-      "snapshot": "ac5d3c2c-649a-4764-a528-b225f32ebb12:32",
-      "cutoff": 1794890072,
-      "created": 1794890072,
-      "meta": {
-        "scanned": 500,
-        "players": 500,
-        "missing": 0,
-        "excluded": 50,
-        "unknown": 0,
-        "full": false,
-        "roster": "all",
-        "officialPlayers": 500
-      },
-      "file": "/data/snapshots/a0e3c8e9864354c11554d09f5667c69785b12b7d84548c83def52cfa9d0c4f6d.json",
-      "sha256": "a0e3c8e9864354c11554d09f5667c69785b12b7d84548c83def52cfa9d0c4f6d",
-      "history": {
-        "snapshot": "ac5d3c2c-649a-4764-a528-b225f32ebb12:32",
-        "file": "/data/history/6c8a41c4bf357ceeaddc955314d879337a021acd06940ff3e7567583caa8fd83.json",
-        "sha256": "6c8a41c4bf357ceeaddc955314d879337a021acd06940ff3e7567583caa8fd83",
-        "observations": 111
-      }
-    },
-    {
-      "season": {
-        "id": 31,
-        "name": "2026-S5赛季",
-        "start": 1788224400,
-        "end": 1793203200
-      },
-      "snapshot": "ac5d3c2c-649a-4764-a528-b225f32ebb12:31",
-      "cutoff": 1793203200,
-      "created": 1794890072,
-      "meta": {
-        "scanned": 500,
-        "players": 500,
-        "missing": 0,
-        "excluded": 50,
-        "unknown": 0,
-        "full": false,
-        "roster": "all",
-        "officialPlayers": 500
-      },
-      "file": "/data/snapshots/ccac91932f7aebaf193456e31a22853149972afb3ec30347218083ed22fdf526.json",
-      "sha256": "ccac91932f7aebaf193456e31a22853149972afb3ec30347218083ed22fdf526",
-      "history": {
-        "snapshot": "ac5d3c2c-649a-4764-a528-b225f32ebb12:31",
-        "file": "/data/history/e4b50fe6af25f5598530ccf215b2514ba68119f24b092fccf5a10c14275b15db.json",
-        "sha256": "e4b50fe6af25f5598530ccf215b2514ba68119f24b092fccf5a10c14275b15db",
-        "observations": 235
-      }
     }
   ],
   "progress": {
-    "state": "running",
-    "stage": "summary",
+    "state": "complete",
+    "stage": "complete",
     "done": 1000,
     "total": 1000,
     "roster": "all",
@@ -196,7 +196,7 @@
         "total": 500
       }
     ],
-    "pendingMatches": 897
+    "pendingMatches": 0
   },
   "automation": {
     "enabled": true,
