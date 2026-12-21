@@ -179,9 +179,9 @@
     }
   ],
   "progress": {
-    "state": "retry",
+    "state": "running",
     "stage": "list",
-    "done": 281,
+    "done": 454,
     "total": 1000,
     "roster": "all",
     "rankings": [
@@ -196,8 +196,7 @@
         "total": 500
       }
     ],
-    "pendingMatches": 16194,
-    "error": "兰博数据暂不可读：来源 HTTP 522"
+    "pendingMatches": 26183
   },
   "automation": {
     "enabled": true,
