@@ -179,7 +179,7 @@
     }
   ],
   "progress": {
-    "state": "retry",
+    "state": "running",
     "stage": "summary",
     "done": 1000,
     "total": 1000,
@@ -196,8 +196,7 @@
         "total": 500
       }
     ],
-    "pendingMatches": 46487,
-    "error": "兰博数据暂不可读：来源 HTTP 522"
+    "pendingMatches": 44847
   },
   "automation": {
     "enabled": true,
