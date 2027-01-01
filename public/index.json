@@ -179,24 +179,24 @@
     }
   ],
   "progress": {
-    "state": "complete",
-    "stage": "complete",
-    "done": 1000,
-    "total": 1000,
+    "state": "running",
+    "stage": "list",
+    "done": 233,
+    "total": 577,
     "roster": "all",
     "rankings": [
+      {
+        "season": 33,
+        "collected": 77,
+        "total": 77
+      },
       {
         "season": 32,
         "collected": 500,
         "total": 500
-      },
-      {
-        "season": 31,
-        "collected": 500,
-        "total": 500
       }
     ],
-    "pendingMatches": 0
+    "pendingMatches": 10236
   },
   "automation": {
     "enabled": true,
