@@ -181,7 +181,7 @@
   "progress": {
     "state": "running",
     "stage": "list",
-    "done": 485,
+    "done": 573,
     "total": 577,
     "roster": "all",
     "rankings": [
@@ -196,7 +196,7 @@
         "total": 500
       }
     ],
-    "pendingMatches": 25651
+    "pendingMatches": 32496
   },
   "automation": {
     "enabled": true,
